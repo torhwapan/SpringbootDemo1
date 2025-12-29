@@ -1,0 +1,17 @@
+server:
+  port: 8080
+  servlet:
+    context-path: /test
+
+spring:
+  application:
+    name: springboot-contextpath-demo
+
+logging:
+  level:
+    root: INFO
+    com.example: DEBUG
+
+# 需要绕过 context-path 的路径（多个用逗号分隔）
+bypass:
+  paths: /passer
